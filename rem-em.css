@@ -1,0 +1,22 @@
+html {
+    font-size: 20px;
+}
+
+.rem-box {
+    background-color: lightskyblue;
+    font-size: 1.5rem;
+    padding: 1rem; 
+}
+
+.em-box {
+    font-size: 1.5em;
+    background-color: lightcoral;
+    padding: 1em;
+}
+
+
+.nested-em {
+    font-size: 1.5em;
+    background-color: lightgreen;
+    padding: 1em;
+}
